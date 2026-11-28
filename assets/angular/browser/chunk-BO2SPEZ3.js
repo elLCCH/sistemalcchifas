@@ -1,0 +1,1 @@
+function i(o){let n=String(o??"").trim().toUpperCase(),r={CERO:0,UN:1,UNO:1,UNA:1,DOS:2,TRES:3,CUATRO:4},a=n.match(/\b(CERO|UN|UNO|UNA|DOS|TRES|CUATRO)\b/);if(a)return r[a[1]];let t=n.match(/\d+/);if(!t)return null;let e=Number(t[0]);return e<=4?e:null}export{i as a};
